@@ -1,13 +1,13 @@
 ![](https://raw.githubusercontent.com/CuriosoInformatico/iconmod/master/icon.png)
 
-El modo de Scripting o el modo OneLiner es un modo hecho aposta para realizar poder realizar Scripts que cambien muchísimos iconos del tirón. O escribir en una sola línea la acción de cambiar un icono si necesidad de un modo interactivo.
+El modo de Scripting o el modo OneLiner es un modo hecho aposta para realizar poder realizar Scripts que cambien muchísimos iconos del tirón. O escribir en una sola línea la acción de cambiar un icono sin necesidad de un modo interactivo.
 
 Este modo tiene una contrapartida y es que necesitamos saber el nombre completo de la aplicación. 
 Para acceder a la ayuda escribimos en la terminal: iconmod, o, iconmod -h, o iconmod --help. 
 
 El resultado será un menú similar a este:
 
-IconMod 1.2 
+IconMod 1.4
 
 -s | --search 		Search an application
 
