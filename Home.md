@@ -6,6 +6,8 @@ El programa tiene una licencia GPL3, por lo que se insta a colaborar y mejorarlo
 
 Se quiere dar un entorno gráfico en próximas versiones, se está discutiendo si hacerlo via web o mediante una aplicación gráfica usando el módulo Tkinter.
 
+Para utilizar cualquier modo es necesario instalarlo primero mediante la ejecución del script setup.sh
+
 Tiene tres modos de uso:
 Modo guiado: Ver apartado guiado
 
