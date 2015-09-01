@@ -6,9 +6,11 @@ El programa tiene una licencia GPL3, por lo que se insta a colaborar y mejorarlo
 
 Se quiere dar un entorno gráfico en próximas versiones, se está discutiendo si hacerlo via web o mediante una aplicación gráfica usando el módulo Tkinter.
 
-Tiene dos modos de uso:
+Tiene tres modos de uso:
 Modo guiado: Ver apartado guiado
 
 Modo de Scripting: Ver apartado de Scripting
+
+*Modo Web: Próximamente
 
 ![](http://4.bp.blogspot.com/-tJ91KTBfUNE/VGYNokxQlBI/AAAAAAAAAXQ/d_F5Etk1fyM/s1600/Captura%2Bde%2Bpantalla%2Bde%2B2014-11-14%2B15%3A11%3A03.png)
